@@ -1,0 +1,10 @@
+Data Analyst
+
+Nous recherchons un Data Analyst pour
+analyser les donnees de notre entreprise.
+
+La maîtrise de Python et SQL est indispensable.
+
+Une connaissance de Pandas serait un plus.
+
+Une expérience avec PostgreSQL serait un atout.

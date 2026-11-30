@@ -1,0 +1,7 @@
+Ingenieur Intelligence Artificielle
+
+Missions principales
+
+- Participer a des projets utilisant Python.
+- Decouvrir les outils Docker et FastAPI.
+- Collaborer avec notre equipe technique.

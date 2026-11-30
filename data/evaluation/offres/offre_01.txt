@@ -1,0 +1,14 @@
+# Data Scientist Junior
+
+## Description du poste
+
+Nous recherchons un Data Scientist Junior
+pour rejoindre notre equipe Data.
+
+## Competences obligatoires
+
+Python, SQL, Machine Learning, Spark
+
+## Competences souhaitees
+
+FastAPI, MLflow, Airflow

@@ -1,0 +1,716 @@
+[
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.011590699999942444,
+            "analyse_cv": 0.0036720999924000353,
+            "analyse_offre": 0.002105199993820861,
+            "matching": 0.004260200003045611,
+            "questions_classiques": 0.00093120000383351,
+            "total": 0.022565599996596575
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.005751899996539578,
+            "analyse_cv": 0.0007236000092234462,
+            "analyse_offre": 0.0017278000013902783,
+            "matching": 0.002164200006518513,
+            "questions_classiques": 0.0025771999935386702,
+            "total": 0.012952000004588626
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.0048423999978695065,
+            "analyse_cv": 0.0006780999974580482,
+            "analyse_offre": 0.006537299996125512,
+            "matching": 0.003417599989916198,
+            "questions_classiques": 0.0019041999912587926,
+            "total": 0.01738590000604745
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.004150499997194856,
+            "analyse_cv": 0.0005567999905906618,
+            "analyse_offre": 0.004635300007066689,
+            "matching": 0.0024836999946273863,
+            "questions_classiques": 0.002147599996533245,
+            "total": 0.013978700008010492
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.01265219999186229,
+            "analyse_cv": 0.0014722000050824136,
+            "analyse_offre": 0.032759700014139526,
+            "matching": 0.004268899996532127,
+            "questions_classiques": 0.0027593999984674156,
+            "total": 0.053919999991194345
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.01133510000363458,
+            "analyse_cv": 0.000822600006358698,
+            "analyse_offre": 0.011071499990066513,
+            "matching": 0.006218599999556318,
+            "questions_classiques": 0.0028981000068597496,
+            "total": 0.032351600006222725
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.007446400006301701,
+            "analyse_cv": 0.0011975999950664118,
+            "analyse_offre": 0.004474699991988018,
+            "matching": 0.007383900010609068,
+            "questions_classiques": 0.002292499993927777,
+            "total": 0.022802299994509667
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.01163210000959225,
+            "analyse_cv": 0.0015411999920615926,
+            "analyse_offre": 0.004914599994663149,
+            "matching": 0.01635399999213405,
+            "questions_classiques": 0.003423100002692081,
+            "total": 0.0378711000084877
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.020140699998592027,
+            "analyse_cv": 0.0036318999918876216,
+            "analyse_offre": 0.008149199988110922,
+            "matching": 0.008953299999120645,
+            "questions_classiques": 0.0031063000060385093,
+            "total": 0.043988199991872534
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.010274500004015863,
+            "analyse_cv": 0.0017806000105338171,
+            "analyse_offre": 0.00512929999968037,
+            "matching": 0.0060246999928494915,
+            "questions_classiques": 0.000869099996634759,
+            "total": 0.02408570000261534
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.007303099991986528,
+            "analyse_cv": 0.0010285000025760382,
+            "analyse_offre": 0.006552600010763854,
+            "matching": 0.011449400000856258,
+            "questions_classiques": 0.0011264000058872625,
+            "total": 0.02746579999802634
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.02495380000618752,
+            "analyse_cv": 0.002689699991606176,
+            "analyse_offre": 0.010792100001708604,
+            "matching": 0.011186000003363006,
+            "questions_classiques": 0.0010409000096842647,
+            "total": 0.050671500008320436
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.008835400003590621,
+            "analyse_cv": 0.0014823999954387546,
+            "analyse_offre": 0.008926800001063384,
+            "matching": 0.005875200004084036,
+            "questions_classiques": 2.8000009479001164e-05,
+            "total": 0.025154299990390427
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.013580200000433251,
+            "analyse_cv": 0.002050400013104081,
+            "analyse_offre": 0.008582499998738058,
+            "matching": 0.00278690000413917,
+            "questions_classiques": 2.580000727903098e-05,
+            "total": 0.0270332999934908
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.04010990000097081,
+            "analyse_cv": 0.00229350000154227,
+            "analyse_offre": 0.013889000008930452,
+            "matching": 0.002824099996360019,
+            "questions_classiques": 2.920000406447798e-05,
+            "total": 0.0591543000045931
+        },
+        "dataset": "developpement_numerique",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.08510609999939334,
+            "analyse_cv": 0.0068866999936290085,
+            "analyse_offre": 0.011852899988298304,
+            "matching": 0.013287099995068274,
+            "questions_classiques": 0.005097999994177371,
+            "total": 0.12224369999603368
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_06_data_scientist.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.026734500002930872,
+            "analyse_cv": 0.0029620000132126734,
+            "analyse_offre": 0.008530299994163215,
+            "matching": 0.002896400008467026,
+            "questions_classiques": 0.005084400007035583,
+            "total": 0.04621449999103788
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_06_data_scientist.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.012251899999682792,
+            "analyse_cv": 0.001399400003720075,
+            "analyse_offre": 0.003832900009001605,
+            "matching": 0.0027799999952549115,
+            "questions_classiques": 0.0020337000023573637,
+            "total": 0.022304400001303293
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_06_data_scientist.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.0032421000069007277,
+            "analyse_cv": 0.00039570000080857426,
+            "analyse_offre": 0.0019148999999742955,
+            "matching": 0.000714000008883886,
+            "questions_classiques": 1.2900010915473104e-05,
+            "total": 0.006281800000579096
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_07_python.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.003101900001638569,
+            "analyse_cv": 0.0003932999970857054,
+            "analyse_offre": 0.002009799994993955,
+            "matching": 0.0013824000052409247,
+            "questions_classiques": 2.81000102404505e-05,
+            "total": 0.0069202000013319775
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_07_python.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.0032878000056371093,
+            "analyse_cv": 0.0004039999912492931,
+            "analyse_offre": 0.0019228000019211322,
+            "matching": 0.0007070999999996275,
+            "questions_classiques": 1.270000939257443e-05,
+            "total": 0.006336700011161156
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_07_python.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.010802199991303496,
+            "analyse_cv": 0.001236700001754798,
+            "analyse_offre": 0.0020763000065926462,
+            "matching": 0.0016345999902114272,
+            "questions_classiques": 0.00020670000230893493,
+            "total": 0.015960000004270114
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_08_ingenieur_ia.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.005853399998159148,
+            "analyse_cv": 0.0005690999969374388,
+            "analyse_offre": 0.0018372999911662191,
+            "matching": 0.0044172999914735556,
+            "questions_classiques": 0.0006326000002445653,
+            "total": 0.013313400006154552
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_08_ingenieur_ia.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.007894099995610304,
+            "analyse_cv": 0.0009563000057823956,
+            "analyse_offre": 0.0017979999975068495,
+            "matching": 0.003137899999273941,
+            "questions_classiques": 0.000582600012421608,
+            "total": 0.014375700004165992
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_08_ingenieur_ia.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 4,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.006536200002301484,
+            "analyse_cv": 0.0005213000113144517,
+            "analyse_offre": 0.0018421999993734062,
+            "matching": 0.0013623999984702095,
+            "questions_classiques": 0.00022600000374950469,
+            "total": 0.010491100008948706
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_09_data_analyst.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 4,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.005654399996274151,
+            "analyse_cv": 0.0005068000027677044,
+            "analyse_offre": 0.0018396000086795539,
+            "matching": 0.001344099990092218,
+            "questions_classiques": 0.00022139999782666564,
+            "total": 0.00956890000088606
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_09_data_analyst.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": false,
+        "nombre_competences": 4,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.0037865999911446124,
+            "analyse_cv": 0.0004931000003125519,
+            "analyse_offre": 0.0018386000010650605,
+            "matching": 0.0013604999985545874,
+            "questions_classiques": 0.00022289999469649047,
+            "total": 0.007704100004048087
+        },
+        "dataset": "test_independant",
+        "fichier": "cv_09_data_analyst.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.5769674000039231,
+            "analyse_cv": 0.0006190999993123114,
+            "analyse_offre": 0.001962099995580502,
+            "matching": 0.001785500004189089,
+            "questions_classiques": 0.0009464999893680215,
+            "total": 0.5822840000037104
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.42719960000249557,
+            "analyse_cv": 0.0005954000080237165,
+            "analyse_offre": 0.0017850000003818423,
+            "matching": 0.0017385000101057813,
+            "questions_classiques": 0.0008142000006046146,
+            "total": 0.43213529999775346
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 6,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.4339818999869749,
+            "analyse_cv": 0.000560200001928024,
+            "analyse_offre": 0.001661899994360283,
+            "matching": 0.0019134000031044707,
+            "questions_classiques": 0.0016171000024769455,
+            "total": 0.4397383999894373
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_01_ia.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3532229999982519,
+            "analyse_cv": 0.000495000000228174,
+            "analyse_offre": 0.0016694999940227717,
+            "matching": 0.0016136000049300492,
+            "questions_classiques": 0.0007341000018641353,
+            "total": 0.35773889999836683
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.36547689999861177,
+            "analyse_cv": 0.0005012000037822872,
+            "analyse_offre": 0.0016776999982539564,
+            "matching": 0.0016017000016290694,
+            "questions_classiques": 0.0007428000099025667,
+            "total": 0.37000260000058915
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 5,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3364995000010822,
+            "analyse_cv": 0.0005035999929532409,
+            "analyse_offre": 0.0017392000008840114,
+            "matching": 0.0014756000018678606,
+            "questions_classiques": 0.0007365000055870041,
+            "total": 0.34095650000381283
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_02_data_analyst.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3758280000038212,
+            "analyse_cv": 0.0006070999952498823,
+            "analyse_offre": 0.0016849999956320971,
+            "matching": 0.0023241000017151237,
+            "questions_classiques": 0.000719599993317388,
+            "total": 0.3811665999965044
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3688536999979988,
+            "analyse_cv": 0.000603899999987334,
+            "analyse_offre": 0.0017368999979225919,
+            "matching": 0.00226910000492353,
+            "questions_classiques": 0.0007007999956840649,
+            "total": 0.37416700000176206
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.39232990000164136,
+            "analyse_cv": 0.0006119000026956201,
+            "analyse_offre": 0.001685500013991259,
+            "matching": 0.002346000008401461,
+            "questions_classiques": 0.0007186000002548099,
+            "total": 0.3976950000069337
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_03_backend.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3622689000039827,
+            "analyse_cv": 0.0005883999983780086,
+            "analyse_offre": 0.0016485999949509278,
+            "matching": 0.0021705999970436096,
+            "questions_classiques": 0.00022950000129640102,
+            "total": 0.3669090000039432
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.38523699999495875,
+            "analyse_cv": 0.0005357000045478344,
+            "analyse_offre": 0.001682499991147779,
+            "matching": 0.0022332000080496073,
+            "questions_classiques": 0.0002305000089108944,
+            "total": 0.38992110000981484
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 8,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3606702000106452,
+            "analyse_cv": 0.0005330999993020669,
+            "analyse_offre": 0.0016716000100132078,
+            "matching": 0.0021707999985665083,
+            "questions_classiques": 0.00023489999875891954,
+            "total": 0.36528259998885915
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_04_ml_engineer.pdf",
+        "repetition": 3
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.2983122000005096,
+            "analyse_cv": 0.00042210001265630126,
+            "analyse_offre": 0.001753800010192208,
+            "matching": 0.0006729000015184283,
+            "questions_classiques": 1.0500007192604244e-05,
+            "total": 0.30117420000897255
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 1
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.31712000000698026,
+            "analyse_cv": 0.00041360000614076853,
+            "analyse_offre": 0.0017111999914050102,
+            "matching": 0.0011109000042779371,
+            "questions_classiques": 1.2299991794861853e-05,
+            "total": 0.32037030000356026
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 2
+    },
+    {
+        "nombre_pages": 1,
+        "ocr_utilise": true,
+        "nombre_competences": 0,
+        "nombre_questions": 4,
+        "temps": {
+            "extraction_pdf": 0.3096320999902673,
+            "analyse_cv": 0.0004363000043667853,
+            "analyse_offre": 0.0017536999948788434,
+            "matching": 0.0007650999905308709,
+            "questions_classiques": 1.1299998732283711e-05,
+            "total": 0.312600699995528
+        },
+        "dataset": "cv_scannes",
+        "fichier": "cv_05_sans_competences.pdf",
+        "repetition": 3
+    }
+]

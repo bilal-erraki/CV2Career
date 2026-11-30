@@ -1,0 +1,13 @@
+Developpeur Backend
+
+Nous recherchons un developpeur Backend.
+
+Compétences obligatoires
+- Python
+- FastAPI
+- PostgreSQL
+- Git
+
+Compétences souhaitées
+- Docker
+- pytest

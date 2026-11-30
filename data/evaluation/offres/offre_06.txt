@@ -1,0 +1,15 @@
+Data Engineer
+
+Nous recherchons un Data Engineer
+pour developper des pipelines de donnees.
+
+Compétences obligatoires
+
+- Python
+- SQL
+- Apache Flink
+
+Compétences souhaitées
+
+- Apache Iceberg
+- Docker

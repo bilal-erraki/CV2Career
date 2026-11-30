@@ -1,0 +1,608 @@
+[
+    {
+        "scenario": {
+            "id": "S01",
+            "nom": "Validation et exploration",
+            "cv": "cv_06_data_scientist.pdf",
+            "offre": "offre_01.txt"
+        },
+        "profil": {
+            "identite": {
+                "nom": "Candidat F",
+                "email": null,
+                "telephone": "2024 - 2026",
+                "liens": {
+                    "linkedin": null,
+                    "github": null
+                }
+            },
+            "competences": [
+                "machine learning",
+                "pandas",
+                "python",
+                "scikit-learn",
+                "sql"
+            ],
+            "domaines_probables": [
+                "Intelligence Artificielle / Data Science",
+                "Data Analysis"
+            ],
+            "formations": [
+                {
+                    "intitule": "Master Data Science",
+                    "periode": "2024 - 2026",
+                    "description": ""
+                },
+                {
+                    "intitule": "Licence Informatique",
+                    "periode": "2021 - 2024",
+                    "description": ""
+                }
+            ],
+            "experiences": [
+                {
+                    "entreprise": "Entreprise Sigma",
+                    "periode": "2025 - 2026",
+                    "poste": "Stagiaire Data Scientist",
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Entrainement de modeles predictifs."
+                    ]
+                },
+                {
+                    "entreprise": "Entreprise Omega",
+                    "periode": "2024 - 2025",
+                    "poste": "Stagiaire Data Analyst",
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Analyse et visualisation des donnees."
+                    ]
+                }
+            ],
+            "projets": [
+                {
+                    "nom": "Prediction de la demande",
+                    "annee": 2026,
+                    "technologies": [
+                        "Python",
+                        "Pandas",
+                        "Scikit-learn"
+                    ],
+                    "details": [],
+                    "realisations": [
+                        "Evaluation des performances."
+                    ]
+                }
+            ]
+        },
+        "offre": {
+            "titre": "Data Scientist Junior",
+            "description": "Description du poste\nNous recherchons un Data Scientist Junior\npour rejoindre notre equipe Data.\nCompetences obligatoires\nPython, SQL, Machine Learning, Spark\nCompetences souhaitees\nFastAPI, MLflow, Airflow",
+            "competences_obligatoires": [
+                "machine learning",
+                "python",
+                "spark",
+                "sql"
+            ],
+            "competences_souhaitees": [
+                "airflow",
+                "fastapi",
+                "mlflow"
+            ]
+        },
+        "matching": {
+            "titre_offre": "Data Scientist Junior",
+            "score_obligatoire": 75.0,
+            "score_souhaite": 0.0,
+            "competences_obligatoires_correspondantes": [
+                "machine learning",
+                "python",
+                "sql"
+            ],
+            "competences_obligatoires_manquantes": [
+                "spark"
+            ],
+            "competences_souhaitees_correspondantes": [],
+            "competences_souhaitees_manquantes": [
+                "airflow",
+                "fastapi",
+                "mlflow"
+            ]
+        },
+        "nombre_demande": 4,
+        "nombre_effectif": 4,
+        "version_prompt": "V2",
+        "statut": "succes",
+        "duree": 4.9158244999998715,
+        "questions": [
+            {
+                "competence": "machine learning",
+                "type": "validation",
+                "question": "Avez-vous entraîné des modèles prédictifs lors de vos expériences ? Si oui, quelles métriques avez-vous principalement utilisées pour évaluer leurs performances ?",
+                "source": "experience"
+            },
+            {
+                "competence": "python",
+                "type": "validation",
+                "question": "Comment utilisez-vous Python pour structurer vos scripts d'analyse ou de modélisation de données au quotidien ?",
+                "source": "generique"
+            },
+            {
+                "competence": "sql",
+                "type": "validation",
+                "question": "Quelle est la différence entre un INNER JOIN et un LEFT JOIN en SQL ? Pouvez-vous donner un exemple d'utilisation ?",
+                "source": "generique"
+            },
+            {
+                "competence": "spark",
+                "type": "exploration",
+                "question": "Que connaissez-vous d'Apache Spark et dans quelles situations le traitement distribué devient-il nécessaire par rapport à des outils traditionnels ?",
+                "source": "generique"
+            }
+        ]
+    },
+    {
+        "scenario": {
+            "id": "S02",
+            "nom": "Personnalisation",
+            "cv": "cv_08_ingenieur_ia.pdf",
+            "texte_offre": "\nIngenieur Intelligence Artificielle\n\nNous recherchons un ingenieur IA pour developper\net deployer des applications intelligentes.\n\nCompétences obligatoires\nDeep Learning, PyTorch, SQL\n\nCompétences souhaitées\nFastAPI\n"
+        },
+        "profil": {
+            "identite": {
+                "nom": "Candidat H",
+                "email": null,
+                "telephone": "2023 - 2026",
+                "liens": {
+                    "linkedin": null,
+                    "github": null
+                }
+            },
+            "competences": [
+                "deep learning",
+                "docker",
+                "fastapi",
+                "python",
+                "pytorch"
+            ],
+            "domaines_probables": [
+                "Intelligence Artificielle / Data Science",
+                "Développement Python"
+            ],
+            "formations": [
+                {
+                    "intitule": "Cycle ingenieur en IA",
+                    "periode": "2023 - 2026",
+                    "description": ""
+                }
+            ],
+            "experiences": [
+                {
+                    "entreprise": "Entreprise Atlas",
+                    "periode": "Mars 2025 - Present",
+                    "poste": "Ingenieur IA",
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Developpement de modeles de Deep Learning.",
+                        "Deploiement des modeles."
+                    ]
+                }
+            ],
+            "projets": [
+                {
+                    "nom": "Detection d'objets",
+                    "annee": 2026,
+                    "technologies": [
+                        "Python",
+                        "PyTorch"
+                    ],
+                    "details": [],
+                    "realisations": [
+                        "Entrainement d'un modele."
+                    ]
+                },
+                {
+                    "nom": "Assistant intelligent",
+                    "annee": 2025,
+                    "technologies": [
+                        "Python",
+                        "FastAPI"
+                    ],
+                    "details": [],
+                    "realisations": [
+                        "Developpement d'une interface de communication."
+                    ]
+                }
+            ]
+        },
+        "offre": {
+            "titre": "Ingenieur Intelligence Artificielle",
+            "description": "Nous recherchons un ingenieur IA pour developper\net deployer des applications intelligentes.\nCompétences obligatoires\nDeep Learning, PyTorch, SQL\nCompétences souhaitées\nFastAPI",
+            "competences_obligatoires": [
+                "deep learning",
+                "pytorch",
+                "sql"
+            ],
+            "competences_souhaitees": [
+                "fastapi"
+            ]
+        },
+        "matching": {
+            "titre_offre": "Ingenieur Intelligence Artificielle",
+            "score_obligatoire": 66.67,
+            "score_souhaite": 100.0,
+            "competences_obligatoires_correspondantes": [
+                "deep learning",
+                "pytorch"
+            ],
+            "competences_obligatoires_manquantes": [
+                "sql"
+            ],
+            "competences_souhaitees_correspondantes": [
+                "fastapi"
+            ],
+            "competences_souhaitees_manquantes": []
+        },
+        "nombre_demande": 4,
+        "nombre_effectif": 4,
+        "version_prompt": "V2",
+        "statut": "succes",
+        "duree": 2.844948400001158,
+        "questions": [
+            {
+                "competence": "deep learning",
+                "type": "validation",
+                "question": "Dans le cadre de votre poste chez Entreprise Atlas, vous avez développé des modèles de Deep Learning. Quels types d'architectures avez-vous principalement utilisés et comment avez-vous géré l'entraînement de ces modèles ?",
+                "source": "experience"
+            },
+            {
+                "competence": "pytorch",
+                "type": "validation",
+                "question": "Pour votre projet 'Detection d'objets', vous avez utilisé PyTorch. Comment avez-vous structuré votre boucle d'entraînement et géré le chargement des données (DataLoader) ?",
+                "source": "projet"
+            },
+            {
+                "competence": "sql",
+                "type": "exploration",
+                "question": "Avez-vous déjà eu l'occasion d'utiliser SQL pour interroger des bases de données dans vos projets ou expériences ? Si oui, quel type de requêtes ou d'optimisations avez-vous eu à mettre en œuvre ?",
+                "source": "generique"
+            },
+            {
+                "competence": "fastapi",
+                "type": "validation",
+                "question": "Dans le cadre de votre projet 'Assistant intelligent', vous avez développé une interface avec FastAPI. Comment avez-vous géré la validation des données d'entrée et la structuration des routes de votre API ?",
+                "source": "projet"
+            }
+        ]
+    },
+    {
+        "scenario": {
+            "id": "S03",
+            "nom": "Correspondance totale",
+            "cv": "cv_09_data_analyst.pdf",
+            "offre": "offre_03.txt"
+        },
+        "profil": {
+            "identite": {
+                "nom": "Candidat I",
+                "email": null,
+                "telephone": "2023 - 2025",
+                "liens": {
+                    "linkedin": null,
+                    "github": null
+                }
+            },
+            "competences": [
+                "pandas",
+                "postgresql",
+                "python",
+                "sql"
+            ],
+            "domaines_probables": [
+                "Data Analysis"
+            ],
+            "formations": [
+                {
+                    "intitule": "Master Analyse de donnees",
+                    "periode": "2023 - 2025",
+                    "description": ""
+                }
+            ],
+            "experiences": [
+                {
+                    "entreprise": "",
+                    "periode": "2025 - 2026",
+                    "poste": null,
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Preparation des donnees.",
+                        "Creation de rapports."
+                    ]
+                }
+            ],
+            "projets": []
+        },
+        "offre": {
+            "titre": "Data Analyst",
+            "description": "Nous recherchons un Data Analyst pour\nanalyser les donnees de notre entreprise.\nLa maîtrise de Python et SQL est indispensable.\nUne connaissance de Pandas serait un plus.\nUne expérience avec PostgreSQL serait un atout.",
+            "competences_obligatoires": [
+                "python",
+                "sql"
+            ],
+            "competences_souhaitees": [
+                "pandas",
+                "postgresql"
+            ]
+        },
+        "matching": {
+            "titre_offre": "Data Analyst",
+            "score_obligatoire": 100.0,
+            "score_souhaite": 100.0,
+            "competences_obligatoires_correspondantes": [
+                "python",
+                "sql"
+            ],
+            "competences_obligatoires_manquantes": [],
+            "competences_souhaitees_correspondantes": [
+                "pandas",
+                "postgresql"
+            ],
+            "competences_souhaitees_manquantes": []
+        },
+        "nombre_demande": 4,
+        "nombre_effectif": 4,
+        "version_prompt": "V2",
+        "statut": "succes",
+        "duree": 2.71944970000186,
+        "questions": [
+            {
+                "competence": "python",
+                "type": "validation",
+                "question": "Avez-vous utilisé Python dans le cadre de votre mission de préparation des données ? Si oui, quelles bibliothèques principales avez-vous mobilisées ?",
+                "source": "experience"
+            },
+            {
+                "competence": "sql",
+                "type": "validation",
+                "question": "Quelle est la différence entre un INNER JOIN et un LEFT JOIN dans une requête SQL ? Pouvez-vous donner un exemple concret d'utilisation ?",
+                "source": "generique"
+            },
+            {
+                "competence": "pandas",
+                "type": "validation",
+                "question": "Comment procéderiez-vous pour traiter les valeurs manquantes dans un DataFrame avec Pandas lors de la phase de préparation des données ?",
+                "source": "experience"
+            },
+            {
+                "competence": "postgresql",
+                "type": "validation",
+                "question": "Dans quelles situations utiliseriez-vous un index sur une table PostgreSQL pour améliorer les performances d'une requête ?",
+                "source": "generique"
+            }
+        ]
+    },
+    {
+        "scenario": {
+            "id": "S04",
+            "nom": "Aucune competence declaree",
+            "cv": "cv_07_python.pdf",
+            "offre": "offre_02.txt"
+        },
+        "profil": {
+            "identite": {
+                "nom": "Candidat G",
+                "email": null,
+                "telephone": "2022 - 2025",
+                "liens": {
+                    "linkedin": null,
+                    "github": null
+                }
+            },
+            "competences": [],
+            "domaines_probables": [],
+            "formations": [
+                {
+                    "intitule": "Licence Genie Logiciel",
+                    "periode": "2022 - 2025",
+                    "description": ""
+                }
+            ],
+            "experiences": [],
+            "projets": []
+        },
+        "offre": {
+            "titre": "Developpeur Backend",
+            "description": "Nous recherchons un developpeur Backend.\nCompétences obligatoires\n- Python\n- FastAPI\n- PostgreSQL\n- Git\nCompétences souhaitées\n- Docker\n- pytest",
+            "competences_obligatoires": [
+                "fastapi",
+                "git",
+                "postgresql",
+                "python"
+            ],
+            "competences_souhaitees": [
+                "docker",
+                "pytest"
+            ]
+        },
+        "matching": {
+            "titre_offre": "Developpeur Backend",
+            "score_obligatoire": 0.0,
+            "score_souhaite": 0.0,
+            "competences_obligatoires_correspondantes": [],
+            "competences_obligatoires_manquantes": [
+                "fastapi",
+                "git",
+                "postgresql",
+                "python"
+            ],
+            "competences_souhaitees_correspondantes": [],
+            "competences_souhaitees_manquantes": [
+                "docker",
+                "pytest"
+            ]
+        },
+        "nombre_demande": 4,
+        "nombre_effectif": 4,
+        "version_prompt": "V2",
+        "statut": "succes",
+        "duree": 3.011990799990599,
+        "questions": [
+            {
+                "competence": "fastapi",
+                "type": "exploration",
+                "question": "Avez-vous déjà eu l'occasion d'utiliser FastAPI pour développer des API ? Si oui, comment gérez-vous la validation des données avec Pydantic dans ce framework ?",
+                "source": "generique"
+            },
+            {
+                "competence": "git",
+                "type": "exploration",
+                "question": "Quelle est votre expérience avec Git pour la gestion de version et le travail en équipe, notamment concernant la gestion des branches et des conflits de fusion ?",
+                "source": "generique"
+            },
+            {
+                "competence": "postgresql",
+                "type": "exploration",
+                "question": "Que savez-vous de PostgreSQL et dans quelles situations utiliseriez-vous des contraintes d'intégrité ou des index pour optimiser les performances ?",
+                "source": "generique"
+            },
+            {
+                "competence": "python",
+                "type": "exploration",
+                "question": "Comment décririez-vous votre niveau de maîtrise de Python, et quels sont selon vous les aspects fondamentaux du langage à maîtriser pour le développement backend ?",
+                "source": "generique"
+            }
+        ]
+    },
+    {
+        "scenario": {
+            "id": "S05",
+            "nom": "Nombre insuffisant de competences",
+            "cv": "cv_06_data_scientist.pdf",
+            "offre": "offre_05.txt"
+        },
+        "profil": {
+            "identite": {
+                "nom": "Candidat F",
+                "email": null,
+                "telephone": "2024 - 2026",
+                "liens": {
+                    "linkedin": null,
+                    "github": null
+                }
+            },
+            "competences": [
+                "machine learning",
+                "pandas",
+                "python",
+                "scikit-learn",
+                "sql"
+            ],
+            "domaines_probables": [
+                "Intelligence Artificielle / Data Science",
+                "Data Analysis"
+            ],
+            "formations": [
+                {
+                    "intitule": "Master Data Science",
+                    "periode": "2024 - 2026",
+                    "description": ""
+                },
+                {
+                    "intitule": "Licence Informatique",
+                    "periode": "2021 - 2024",
+                    "description": ""
+                }
+            ],
+            "experiences": [
+                {
+                    "entreprise": "Entreprise Sigma",
+                    "periode": "2025 - 2026",
+                    "poste": "Stagiaire Data Scientist",
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Entrainement de modeles predictifs."
+                    ]
+                },
+                {
+                    "entreprise": "Entreprise Omega",
+                    "periode": "2024 - 2025",
+                    "poste": "Stagiaire Data Analyst",
+                    "localisation": null,
+                    "details": [],
+                    "missions": [
+                        "Analyse et visualisation des donnees."
+                    ]
+                }
+            ],
+            "projets": [
+                {
+                    "nom": "Prediction de la demande",
+                    "annee": 2026,
+                    "technologies": [
+                        "Python",
+                        "Pandas",
+                        "Scikit-learn"
+                    ],
+                    "details": [],
+                    "realisations": [
+                        "Evaluation des performances."
+                    ]
+                }
+            ]
+        },
+        "offre": {
+            "titre": "Developpeur Python Junior",
+            "description": "Nous recherchons un profil motive.\nUne formation interne sera proposee.\nCompétences souhaitées\nPython, Git, Docker",
+            "competences_obligatoires": [],
+            "competences_souhaitees": [
+                "docker",
+                "git",
+                "python"
+            ]
+        },
+        "matching": {
+            "titre_offre": "Developpeur Python Junior",
+            "score_obligatoire": null,
+            "score_souhaite": 33.33,
+            "competences_obligatoires_correspondantes": [],
+            "competences_obligatoires_manquantes": [],
+            "competences_souhaitees_correspondantes": [
+                "python"
+            ],
+            "competences_souhaitees_manquantes": [
+                "docker",
+                "git"
+            ]
+        },
+        "nombre_demande": 4,
+        "nombre_effectif": 3,
+        "version_prompt": "V2",
+        "statut": "succes",
+        "duree": 3.010487799998373,
+        "questions": [
+            {
+                "competence": "python",
+                "type": "validation",
+                "question": "Comment gérez-vous la lecture et la manipulation de structures de données complexes dans un script Python ?",
+                "source": "projet"
+            },
+            {
+                "competence": "docker",
+                "type": "exploration",
+                "question": "Avez-vous déjà eu l'occasion d'utiliser Docker pour la conteneurisation d'applications ? Si oui, pouvez-vous expliquer comment vous l'avez mis en œuvre ?",
+                "source": "generique"
+            },
+            {
+                "competence": "git",
+                "type": "exploration",
+                "question": "Que connaissez-vous de l'utilisation de Git pour la gestion de version, et dans quel cadre avez-vous pu l'utiliser ?",
+                "source": "generique"
+            }
+        ]
+    }
+]

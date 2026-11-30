@@ -1,0 +1,85 @@
+[
+    {
+        "fichier": "offre_01.txt",
+        "competences_obligatoires": [
+            "python",
+            "sql",
+            "machine learning",
+            "spark"
+        ],
+        "competences_souhaitees": [
+            "fastapi",
+            "mlflow",
+            "airflow"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_02.txt",
+        "competences_obligatoires": [
+            "python",
+            "fastapi",
+            "postgresql",
+            "git"
+        ],
+        "competences_souhaitees": [
+            "docker",
+            "pytest"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_03.txt",
+        "competences_obligatoires": [
+            "python",
+            "sql"
+        ],
+        "competences_souhaitees": [
+            "pandas",
+            "postgresql"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_04.txt",
+        "competences_obligatoires": [
+            "python",
+            "machine learning",
+            "scikit-learn"
+        ],
+        "competences_souhaitees": [
+            "mlflow",
+            "dvc"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_05.txt",
+        "competences_obligatoires": [],
+        "competences_souhaitees": [
+            "python",
+            "git",
+            "docker"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_06.txt",
+        "competences_obligatoires": [
+            "python",
+            "sql",
+            "apache flink"
+        ],
+        "competences_souhaitees": [
+            "apache iceberg",
+            "docker"
+        ],
+        "offre_valide": true
+    },
+    {
+        "fichier": "offre_07.txt",
+        "competences_obligatoires": [],
+        "competences_souhaitees": [],
+        "offre_valide": false
+    }
+]

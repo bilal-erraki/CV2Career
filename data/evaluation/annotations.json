@@ -1,0 +1,52 @@
+[
+    {
+        "fichier": "cv_01_ia.pdf",
+        "competences_attendues": [
+            "python",
+            "pytorch",
+            "tensorflow",
+            "machine learning",
+            "deep learning",
+            "computer vision"
+        ]
+    },
+    {
+        "fichier": "cv_02_data_analyst.pdf",
+        "competences_attendues": [
+            "python",
+            "sql",
+            "pandas",
+            "postgresql",
+            "séries temporelles"
+        ]
+    },
+    {
+        "fichier": "cv_03_backend.pdf",
+        "competences_attendues": [
+            "python",
+            "sql",
+            "fastapi",
+            "api rest",
+            "postgresql",
+            "git",
+            "docker",
+            "pytest"
+        ]
+    },
+    {
+        "fichier": "cv_04_ml_engineer.pdf",
+        "competences_attendues": [
+            "python",
+            "scikit-learn",
+            "dvc",
+            "mlflow",
+            "docker",
+            "fastapi",
+            "streamlit"
+        ]
+    },
+    {
+        "fichier": "cv_05_sans_competences.pdf",
+        "competences_attendues": []
+    }
+]

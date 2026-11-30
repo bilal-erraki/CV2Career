@@ -1,0 +1,14 @@
+Machine Learning Engineer
+
+Missions principales
+
+- Participer au deploiement des modeles avec Docker.
+- Developper des interfaces avec Streamlit.
+
+Compétences obligatoires
+
+Python, Machine Learning, Scikit-learn
+
+Compétences souhaitées
+
+MLflow, DVC
